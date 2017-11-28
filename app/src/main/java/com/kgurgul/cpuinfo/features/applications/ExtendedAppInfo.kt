@@ -29,5 +29,6 @@ import kotlinx.android.parcel.Parcelize
 @Parcelize
 data class ExtendedAppInfo(val name: String,
                            val packageName: String,
+                           val sourceDir: String,
                            val nativeLibraryDir: String?,
                            var appSize: Long = 0) : Parcelable
