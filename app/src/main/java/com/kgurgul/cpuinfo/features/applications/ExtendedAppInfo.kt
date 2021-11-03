@@ -20,11 +20,6 @@ import android.net.Uri
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
 
-/**
- * Model for [ApplicationsAdapter]
- *
- * @author kgurgul
- */
 @Parcelize
 data class ExtendedAppInfo(
         val name: String,
