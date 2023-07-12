@@ -38,7 +38,7 @@ fun CpuCheckbox(
         )
         Text(
             text = text,
-            style = MaterialTheme.typography.bodyLarge,
+            style = MaterialTheme.typography.bodyMedium,
             modifier = Modifier.padding(start = spacingMedium)
         )
     }
