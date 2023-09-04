@@ -16,7 +16,4 @@
 
 package com.kgurgul.cpuinfo.features.temperature.list
 
-/**
- * Model for temperature items
- */
-data class TemperatureItem(val iconRes: Int, val name: String, var temperature: Float)
+data class TemperatureItem(val iconRes: Int, val name: String, val temperature: Float)
