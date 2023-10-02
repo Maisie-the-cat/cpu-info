@@ -35,12 +35,6 @@ import java.io.InputStreamReader
 import java.security.Security
 import javax.inject.Inject
 
-/**
- * ViewModel for Android OS info. It is simple container for a lot of static data from Android so
- * it won't required any public methods.
- *
- * @author kgurgul
- */
 @HiltViewModel
 class AndroidInfoViewModel @Inject constructor(
     application: Application,
