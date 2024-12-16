@@ -301,7 +301,7 @@ private fun ThemeDialog(
 }
 
 @Composable
-private fun getThemeName(option: String): String {
+fun getThemeName(option: String): String {
     return when (option) {
         DarkThemeConfig.FOLLOW_SYSTEM.prefName -> stringResource(Res.string.pref_theme_default)
         DarkThemeConfig.LIGHT.prefName -> stringResource(Res.string.pref_theme_light)
@@ -311,7 +311,7 @@ private fun getThemeName(option: String): String {
 }
 
 @Composable
-private fun getTemperatureUnit(option: Int): String {
+fun getTemperatureUnit(option: Int): String {
     return when (option) {
         TemperatureFormatter.CELSIUS -> stringResource(Res.string.celsius)
         TemperatureFormatter.FAHRENHEIT -> stringResource(Res.string.fahrenheit)
