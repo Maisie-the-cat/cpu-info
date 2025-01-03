@@ -14,6 +14,7 @@ import com.google.android.horologist.compose.layout.ScalingLazyColumnDefaults
 import com.google.android.horologist.compose.layout.ScreenScaffold
 import com.google.android.horologist.compose.layout.rememberResponsiveColumnState
 import com.google.android.horologist.compose.material.ListHeaderDefaults.firstItemPadding
+import com.google.android.horologist.compose.material.ListHeaderDefaults.itemPadding
 import com.google.android.horologist.compose.material.ResponsiveListHeader
 import com.kgurgul.cpuinfo.domain.model.getKey
 import com.kgurgul.cpuinfo.domain.model.getName
@@ -61,10 +62,19 @@ fun WearOsInfoScreen(
                 uiState.items,
                 key = { itemValue -> itemValue.getKey() },
             ) { itemValue ->
-                WearCpuChip(
-                    label = itemValue.getName(),
-                    secondaryLabel = itemValue.getValue(),
-                )
+                if (itemValue.getValue().isEmpty()) {
+                    ResponsiveListHeader(contentPadding = itemPadding()) {
+                        Text(
+                            text = itemValue.getName(),
+                            color = MaterialTheme.colors.onBackground,
+                        )
+                    }
+                } else {
+                    WearCpuChip(
+                        label = itemValue.getName(),
+                        secondaryLabel = itemValue.getValue(),
+                    )
+                }
             }
         }
     }
